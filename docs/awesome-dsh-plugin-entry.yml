@@ -1,0 +1,17 @@
+# awesome-dsh-plugin 收录条目
+#
+# 用法：把本文件内容复制成 awesome-dsh-plugin 仓库里的
+#   data/plugins/<owner>__<repo>.yml
+# （例如 data/plugins/Yang1__dsh-ensp-topo.yml）
+# 然后把 YOUR_GITHUB 换成你的 GitHub 账号，提一个 PR 即可。
+# 规范来源：awesome-dsh-plugin/awesome-dsh-plugin 的 contributing.md
+#   - 前置条件：代码放在你自己的公开 GitHub 仓库
+#   - 一个 PR 只加这一个文件；最多 3 条；不动别人的条目
+#   - description.en 必填，zh 可留空由维护者补
+
+url: https://github.com/YOUR_GITHUB/dsh-ensp-topo
+name: YOUR_GITHUB/dsh-ensp-topo
+category: tools
+description:
+  en: 'eNSP topology assistant for DSH: create, inspect, and validate Huawei eNSP .topo files, including port-name to 0-based interface index conversion.'
+  zh: 'eNSP 拓扑助手：按设备和链路描述生成华为 eNSP 拓扑文件，解析现成拓扑，并校验端口重复占用、悬空链路、索引越界等问题。'

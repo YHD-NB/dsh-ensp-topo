@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="eNSP topology">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#123a5e"/>
+    </linearGradient>
+    <linearGradient id="link" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4fd1c5"/>
+      <stop offset="1" stop-color="#63b3ed"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <g stroke="url(#link)" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M21 21 L32 32"/>
+    <path d="M43 21 L32 32"/>
+    <path d="M32 32 L32 46"/>
+    <path d="M21 43 L32 32"/>
+    <path d="M43 43 L32 32"/>
+  </g>
+  <g fill="#4fd1c5">
+    <circle cx="21" cy="21" r="4.2"/>
+    <circle cx="43" cy="21" r="4.2"/>
+    <circle cx="21" cy="43" r="4.2"/>
+    <circle cx="43" cy="43" r="4.2"/>
+  </g>
+  <circle cx="32" cy="32" r="6.5" fill="#63b3ed" stroke="#e6f7ff" stroke-width="2"/>
+  <circle cx="32" cy="52" r="3.6" fill="#63b3ed"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "eNSP topology assistant",
+    "description": "Create, inspect, and validate Huawei eNSP .topo files. Lay out devices and links, convert port names to interface indexes, and catch duplicate ports or dangling links before opening the topology in eNSP.",
+    "detail": "docs/DETAIL.md"
+  }
+}

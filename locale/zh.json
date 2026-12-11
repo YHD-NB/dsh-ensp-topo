@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "eNSP 拓扑助手",
+    "description": "生成、解析、校验华为 eNSP 的 .topo 拓扑文件：按设备和链路描述生成拓扑，端口名自动换算成接口索引，并在打开 eNSP 前发现端口重复占用、悬空链路等问题。",
+    "detail": "docs/DETAIL.md"
+  }
+}
